@@ -125,8 +125,7 @@ baseboard/
 │   ├── jobset.kicad_jobset     # manufacturing-output jobs
 │   └── 3d_vendor/              # vendor 3D models (download locally, not tracked)
 ├── production/                 # generated manufacturing package (per release)
-├── assets/                     # images
-└── CHANGELOG.md                # board revision history
+└── assets/                     # images
 ```
 
 ## Opening the design
@@ -177,5 +176,5 @@ The MICA biochip is described in H. Liu et al., "A 40k-Pixel Multimodal Biophysi
 See the [top-level README](../../README.md#license).
 | Content | License |
 |---|---|
-| Hardware design files | [Solderpad Hardware License v0.51](LICENSES/SHL-0.51.txt) (`SHL-0.51`) |
-| Documentation and images  | [Creative Commons Attribution 4.0](LICENSES/CC-BY-4.0.txt) (`CC-BY-4.0`) |
+| Hardware design files | [Solderpad Hardware License v0.51](../../LICENSES/SHL-0.51.txt) (`SHL-0.51`) |
+| Documentation and images  | [Creative Commons Attribution 4.0](../../LICENSES/CC-BY-4.0.txt) (`CC-BY-4.0`) |

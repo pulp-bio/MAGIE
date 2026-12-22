@@ -117,7 +117,6 @@ pulser_interposer/
 ├── MAGIE_pulser_interposer.kicad_sch   # top level: frontend slots, I2C switch, clock U.FLs, headers
 ├── MAGIE_pulser_interposer.kicad_pcb   # PCB layout
 ├── MAGIE_pulser_interposer.kicad_dru   # custom design rules
-├── CHANGELOG.md                        # revision history
 ├── fabrication-toolkit-options.json    # KiCad Fabrication Toolkit settings
 └── hw/
     ├── magie_interface.kicad_sch       # baseboard connector J14, camera connectors and links

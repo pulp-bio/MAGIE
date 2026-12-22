@@ -79,7 +79,6 @@ frontend_tester/
 ├── MAGIE_frontend_tester.kicad_sch   # top level: PCIe slot, headers, SMA clocks
 ├── MAGIE_frontend_tester.kicad_pcb   # PCB layout
 ├── MAGIE_frontend_tester.kicad_dru   # custom design rules
-├── CHANGELOG.md                      # revision history
 ├── hw/
 │   ├── fmc_iwave.kicad_sch           # FMC connector to the iWave development kit
 │   └── jobset.kicad_jobset           # manufacturing-output jobs
@@ -111,6 +110,6 @@ The outputs are written to `generated/`.
 See the [top-level README](../../README.md#license).
 | Content | License |
 |---|---|
-| Hardware design files | [Solderpad Hardware License v0.51](LICENSES/SHL-0.51.txt) (`SHL-0.51`) |
-| Documentation and images  | [Creative Commons Attribution 4.0](LICENSES/CC-BY-4.0.txt) (`CC-BY-4.0`) |
+| Hardware design files | [Solderpad Hardware License v0.51](../../LICENSES/SHL-0.51.txt) (`SHL-0.51`) |
+| Documentation and images  | [Creative Commons Attribution 4.0](../../LICENSES/CC-BY-4.0.txt) (`CC-BY-4.0`) |
 

@@ -111,7 +111,6 @@ pulser_frontend/
 ├── MAGIE_pulser_frontend.kicad_sch   # top level: channel groups, connectors, clocks, power
 ├── MAGIE_pulser_frontend.kicad_pcb   # PCB layout
 ├── MAGIE_pulser_frontend.kicad_dru   # custom design rules
-├── CHANGELOG.md                      # revision history
 └── hw/
     ├── chan.kicad_sch        # one channel group (instantiated 4×)
     ├── pulser.kicad_sch      # STHV1600 pulser and transducer matching
@@ -155,5 +154,5 @@ Supervision: Dr. Andrea Cossettini, Dr. Christian Vogt, Prof. Dr. Luca Benini (I
 See the [top-level README](../../README.md#license).
 | Content | License |
 |---|---|
-| Hardware design files | [Solderpad Hardware License v0.51](LICENSES/SHL-0.51.txt) (`SHL-0.51`) |
-| Documentation and images  | [Creative Commons Attribution 4.0](LICENSES/CC-BY-4.0.txt) (`CC-BY-4.0`) |
+| Hardware design files | [Solderpad Hardware License v0.51](../../LICENSES/SHL-0.51.txt) (`SHL-0.51`) |
+| Documentation and images  | [Creative Commons Attribution 4.0](../../LICENSES/CC-BY-4.0.txt) (`CC-BY-4.0`) |
